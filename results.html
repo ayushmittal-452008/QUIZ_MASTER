@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Results &amp; Leaderboard — QuizMaster</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main Navigation">
+      <a href="index.html" class="brand-logo">QuizMaster</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="quiz.html" class="nav-link">Quiz</a></li>
+        <li><a href="results.html" class="nav-link active" aria-current="page">Results</a></li>
+        <li><a href="login.html" class="nav-link">Login</a></li>
+        <li><a href="register.html" class="nav-link">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content results-main">
+    <div class="container results-container">
+      <!-- Results Summary Card -->
+      <section id="resultsCard" class="results-card" aria-labelledby="resultsHeading">
+        <header class="results-header">
+          <h1 id="resultsHeading" class="results-title">Quiz Results</h1>
+          <p class="results-player">Player: <strong id="resultUser">Guest</strong></p>
+        </header>
+
+        <div class="results-stats">
+          <div class="stat-item">
+            <span class="stat-label">Score</span>
+            <span id="scoreDisplay" class="stat-value">0 / 0</span>
+          </div>
+
+          <div class="stat-item">
+            <span class="stat-label">Percentage</span>
+            <span id="percentDisplay" class="stat-value">0%</span>
+          </div>
+
+          <div class="stat-item">
+            <span class="stat-label">Performance Badge</span>
+            <span id="badgeDisplay" class="stat-badge">—</span>
+          </div>
+        </div>
+
+        <div class="results-actions">
+          <a href="quiz.html" class="btn btn-primary">Retake Quiz</a>
+        </div>
+      </section>
+
+      <!-- Answer Review Section -->
+      <section class="review-section" aria-labelledby="reviewHeading">
+        <h2 id="reviewHeading" class="section-title">Answer Review</h2>
+        <div id="reviewContainer" class="review-container">
+          <article class="review-item">
+            <h3 class="review-question">Sample question will appear here after completing a quiz.</h3>
+            <p class="review-user-answer">Your Answer: <span>—</span></p>
+            <p class="review-correct-answer">Correct Answer: <span>—</span></p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Leaderboard Section -->
+      <section class="leaderboard-section" aria-labelledby="leaderboardHeading">
+        <h2 id="leaderboardHeading" class="section-title">Leaderboard</h2>
+        <div class="table-wrapper">
+          <table class="leaderboard-table">
+            <thead>
+              <tr>
+                <th scope="col">Rank</th>
+                <th scope="col">Name</th>
+                <th scope="col">Category</th>
+                <th scope="col">Score</th>
+              </tr>
+            </thead>
+            <tbody id="leaderboardBody">
+              <tr>
+                <td>1</td>
+                <td>—</td>
+                <td>—</td>
+                <td>—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <p class="footer-text">&copy; 2026 QuizMaster. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/results.js"></script>
+</body>
+</html>

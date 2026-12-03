@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz — QuizMaster</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main Navigation">
+      <a href="index.html" class="brand-logo">QuizMaster</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="quiz.html" class="nav-link active" aria-current="page">Quiz</a></li>
+        <li><a href="results.html" class="nav-link">Results</a></li>
+        <li><a href="login.html" class="nav-link">Login</a></li>
+        <li><a href="register.html" class="nav-link">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content quiz-main">
+    <div class="container quiz-container">
+      <!-- Quiz Setup / Start Box -->
+      <section id="quizStartBox" class="quiz-start-box" aria-labelledby="quizSetupHeading">
+        <h1 id="quizSetupHeading" class="quiz-setup-title">Start Your Quiz</h1>
+        <p class="quiz-setup-subtitle">Select a category below and test your knowledge against the clock.</p>
+
+        <div class="form-group">
+          <label for="categorySelect" class="form-label">Quiz Category</label>
+          <select id="categorySelect" name="category" class="form-select">
+            <option value="html-css">HTML &amp; CSS</option>
+            <option value="javascript">JavaScript Basics</option>
+            <option value="computer-science">Computer Science</option>
+            <option value="general-knowledge">General Knowledge</option>
+          </select>
+        </div>
+
+        <div class="quiz-start-actions">
+          <button type="button" id="startQuizBtn" class="btn btn-primary">Start Quiz</button>
+        </div>
+      </section>
+
+      <!-- Active Quiz Container -->
+      <section id="quizBox" class="quiz-box" aria-labelledby="questionText">
+        <div class="quiz-top-bar">
+          <span id="questionCounter" class="question-counter">Question 1 of 10</span>
+
+          <div class="progress-wrapper" aria-label="Quiz Progress">
+            <div class="progress-track">
+              <div id="progressBar" class="progress-fill"></div>
+            </div>
+          </div>
+
+          <span id="timerDisplay" class="timer-display" aria-live="off">00:30</span>
+        </div>
+
+        <div class="quiz-question-area">
+          <h2 id="questionText" class="question-text">Question text will appear here.</h2>
+
+          <div id="optionsContainer" class="options-container" role="group" aria-label="Answer Options">
+            <button type="button" class="option-btn">Option A</button>
+            <button type="button" class="option-btn">Option B</button>
+            <button type="button" class="option-btn">Option C</button>
+            <button type="button" class="option-btn">Option D</button>
+          </div>
+        </div>
+
+        <p id="quizFeedback" class="quiz-feedback" aria-live="polite"></p>
+
+        <div class="quiz-actions">
+          <button type="button" id="nextBtn" class="btn btn-secondary">Next Question</button>
+          <button type="button" id="submitBtn" class="btn btn-primary">Submit Quiz</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <p class="footer-text">&copy; 2026 QuizMaster. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/quiz.js"></script>
+</body>
+</html>

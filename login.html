@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login — QuizMaster</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main Navigation">
+      <a href="index.html" class="brand-logo">QuizMaster</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="quiz.html" class="nav-link">Quiz</a></li>
+        <li><a href="results.html" class="nav-link">Results</a></li>
+        <li><a href="login.html" class="nav-link active" aria-current="page">Login</a></li>
+        <li><a href="register.html" class="nav-link">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content auth-main">
+    <section class="auth-section container" aria-labelledby="loginHeading">
+      <div class="auth-card">
+        <header class="auth-header">
+          <h1 id="loginHeading" class="auth-title">Welcome Back</h1>
+          <p class="auth-subtitle">Sign in to continue your QuizMaster journey.</p>
+        </header>
+
+        <form id="loginForm" class="auth-form" novalidate>
+          <div class="form-group">
+            <label for="loginEmail" class="form-label">Email Address</label>
+            <input
+              type="email"
+              id="loginEmail"
+              name="email"
+              class="form-input"
+              placeholder="you@example.com"
+              autocomplete="email"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="loginPassword" class="form-label">Password</label>
+            <input
+              type="password"
+              id="loginPassword"
+              name="password"
+              class="form-input"
+              placeholder="Enter your password"
+              autocomplete="current-password"
+              required
+            >
+          </div>
+
+          <div class="form-group form-checkbox-group">
+            <label class="checkbox-label" for="rememberMe">
+              <input type="checkbox" id="rememberMe" name="rememberMe" class="form-checkbox">
+              <span>Remember me</span>
+            </label>
+          </div>
+
+          <div id="loginMessage" class="form-message" role="alert" aria-live="polite"></div>
+
+          <button type="submit" class="btn btn-primary btn-full">Login</button>
+        </form>
+
+        <p class="auth-footer-text">
+          Don&apos;t have an account? <a href="register.html" class="auth-link">Register here</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <p class="footer-text">&copy; 2026 QuizMaster. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>

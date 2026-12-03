@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuizMaster — Interactive Online Quiz Platform</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main Navigation">
+      <a href="index.html" class="brand-logo">QuizMaster</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
+        <li><a href="quiz.html" class="nav-link">Quiz</a></li>
+        <li><a href="results.html" class="nav-link">Results</a></li>
+        <li><a href="login.html" class="nav-link">Login</a></li>
+        <li><a href="register.html" class="nav-link">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-container">
+        <h1 class="hero-title">Test Your Knowledge with QuizMaster</h1>
+        <p class="hero-subtitle">
+          Challenge yourself across web development, computer science, and general knowledge with timed interactive quizzes and instant score tracking.
+        </p>
+        <div class="hero-actions">
+          <a href="quiz.html" class="btn btn-primary">Start Quiz</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quiz Categories Section -->
+    <section class="categories-section container" aria-labelledby="categoriesHeading">
+      <div class="section-header">
+        <h2 id="categoriesHeading" class="section-title">Quiz Categories</h2>
+        <p class="section-subtitle">Choose a topic below to begin your quiz session.</p>
+      </div>
+
+      <div class="categories-grid">
+        <article class="category-card">
+          <h3 class="category-title">HTML &amp; CSS</h3>
+          <p class="category-description">
+            Master semantic markup, page structure, Flexbox, Grid, and responsive web design fundamentals.
+          </p>
+          <a href="quiz.html?category=html-css" class="btn btn-secondary">Take Quiz</a>
+        </article>
+
+        <article class="category-card">
+          <h3 class="category-title">JavaScript Basics</h3>
+          <p class="category-description">
+            Test your understanding of variables, functions, arrays, events, and DOM manipulation.
+          </p>
+          <a href="quiz.html?category=javascript" class="btn btn-secondary">Take Quiz</a>
+        </article>
+
+        <article class="category-card">
+          <h3 class="category-title">Computer Science</h3>
+          <p class="category-description">
+            Explore core concepts including data structures, algorithms, operating systems, and networking.
+          </p>
+          <a href="quiz.html?category=computer-science" class="btn btn-secondary">Take Quiz</a>
+        </article>
+
+        <article class="category-card">
+          <h3 class="category-title">General Knowledge</h3>
+          <p class="category-description">
+            Challenge yourself with a mix of science, history, geography, technology, and everyday trivia.
+          </p>
+          <a href="quiz.html?category=general-knowledge" class="btn btn-secondary">Take Quiz</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works-section" aria-labelledby="howItWorksHeading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="howItWorksHeading" class="section-title">How It Works</h2>
+          <p class="section-subtitle">Get started in three simple steps.</p>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-number">1</span>
+            <h3 class="step-title">Select a Category</h3>
+            <p class="step-description">
+              Pick from HTML &amp; CSS, JavaScript Basics, Computer Science, or General Knowledge.
+            </p>
+          </li>
+
+          <li class="step-card">
+            <span class="step-number">2</span>
+            <h3 class="step-title">Answer Timed Questions</h3>
+            <p class="step-description">
+              Read each multiple-choice question carefully and submit your answers before the timer runs out.
+            </p>
+          </li>
+
+          <li class="step-card">
+            <span class="step-number">3</span>
+            <h3 class="step-title">Review &amp; Rank</h3>
+            <p class="step-description">
+              View your score breakdown, review correct answers, and compare your rank on the leaderboard.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <p class="footer-text">&copy; 2026 QuizMaster. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
